@@ -189,6 +189,6 @@ superstore-sales-dashboard/
 **[Vijay kumar stambhampally]**
 - LinkedIn: [linkedin.com/in/vijay-kumar-stambhampally-23394b3a7/]
 - GitHub: [github.com/vijaykumarstambhampally]
-- Email: [vijaykumar.stambhampally@gmail.com]
+- Email: [stambhampally.vijaykumar@gmail.com]
 
 *If you found this project useful, feel free to star the repo.*
