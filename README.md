@@ -2,7 +2,7 @@
 
 **An end-to-end analysis of the Superstore sales dataset using Excel, SQL (MySQL) and Power BI, answering which products, regions and customer segments drive revenue and profit, and how sales trend over time.**
 
-![Dashboard Overview](images/excel dashboard.png, powerbi dahboard)
+<img width="1198" height="673" alt="superstore" src="https://github.com/user-attachments/assets/2088dfb8-9121-4ef0-a96b-464611f2b5d1" />
 
 ---
 
@@ -85,12 +85,6 @@ The cleaned data was loaded into MySQL (`superstore_db`) and analysed with queri
 - Built a `Date` table and a one-to-many relationship to `Order Date`
 - Wrote DAX measures: Total Sales, Total Profit, Profit Margin %, Total Orders, Total Customers, Avg Order Value, Sales LY and Sales YoY %
 - Designed an interactive dashboard with KPI cards, trend, product, region and segment visuals, and slicers for Year, Region and Segment
-
-- 
-  <img width="1198" height="673" alt="superstore" src="https://github.com/user-attachments/assets/2088dfb8-9121-4ef0-a96b-464611f2b5d1" />
-
-
-
 ---
 
 ## Key Insights
